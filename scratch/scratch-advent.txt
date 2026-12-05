@@ -1,0 +1,5 @@
+Create a joke-a-day Christmas advent calendar.
+* Making sprites large!
+* Clicking on sprites
+* Lists
+* Effects
